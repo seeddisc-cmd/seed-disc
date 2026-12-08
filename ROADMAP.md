@@ -1,0 +1,25 @@
+# Seed Disc research roadmap
+
+## Open for review now
+
+The initial research series sets out three decisions that should shape the design: what knowledge to preserve, which material–mark combinations to test, and how much useful information a reader could recover. The reports are ready to critique. Their scenarios and test plans are not experimental results.
+
+- **Knowledge selection.** Challenge the selection criteria and try a worked lesson without its intended answer. Compare calendar construction, geometry, and mechanics without assuming which should come first. [Report 01](research/CKS_01_What_Knowledge_Earns_Space.md)
+- **Materials and marking.** Review the evidence for complete material–finish–process–readout combinations. Identify the assumptions a supplier or lab would need to replace with measurements. [Report 02](research/CKS_02_Materials_and_Marking_Methods.md)
+- **Recoverable capacity.** Recalculate a scenario and try to break it with a plausible readout limitation, missing key, or incomplete diagram. Compare alternative shapes and allocations at equal area. [Report 03](research/CKS_03_Recoverable_Information_Capacity.md) · [Workbook](research/CKS_03_Capacity_Model.xlsx)
+
+In this phase, the useful outputs are corrected claims, better alternatives, a more precise definition of success, and priorities for tests. No specimen or participant is needed to review the reports.
+
+## Prepare for later validation
+
+**Paper reader study.** Turn one candidate lesson into a complete fixture at actual size. Compare it with an equally sized, plain teaching panel. Record whether readers can apply the lesson to an unseen example, not just where they look first. A start-cue exercise can answer a narrower question separately.
+
+**Stainless control coupon.** Specify the geometry, finish, mark type and viewing conditions. Confirm a coarse reference before escalating to finer features. Keep transcription separate from interpretation. Compare other materials or processes under matched conditions without choosing a final substrate.
+
+**Damage and handoff.** After the first reader and mark baselines are established, remove a key, panel, or face. Ask whether a second reader can verify and build on an earlier partial interpretation.
+
+## Revisit the design after the evidence
+
+Select or reject candidate lessons, allocations, and processes based on the results. If a smaller or simpler design performs as well, favor it. If a convincing critique calls the premise into question, define the least expensive fair test that could settle it.
+
+See [Where you fit](REVIEW_GUIDE.md) for concrete review requests.

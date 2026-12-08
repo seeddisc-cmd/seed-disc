@@ -1,22 +1,25 @@
 # Seed Disc
 
-Seed Disc, also called the Civilizational Knowledge Seed (CKS), is an open research project exploring how durable physical artifacts can help future readers discover, interpret, and reconstruct foundational knowledge without assuming access to our languages or technology.
+Seed Disc is an open research project asking whether a durable physical artifact can help future readers reconstruct useful knowledge when our languages, tools, and institutions are unavailable. We investigate three questions before choosing the design.
 
-Our guiding principle is **“Derivation before convention.”** Where possible, readers should be able to infer a symbol's meaning or a rule from patterns and relationships on the artifact itself.
+| Research question | What’s available |
+| --- | --- |
+| **What knowledge earns space?** | [Knowledge selection report](research/CKS_01_What_Knowledge_Earns_Space.md) with worked examples in calendar construction, shadow-ratio geometry, and lever balance. |
+| **Which materials and marking methods are worth testing?** | [Materials and marking report](research/CKS_02_Materials_and_Marking_Methods.md) with comparative evidence and a proposed coupon program. |
+| **How much can a finder recover and use?** | [Recoverable capacity report](research/CKS_03_Recoverable_Information_Capacity.md) and an [editable Excel model](research/CKS_03_Capacity_Model.xlsx). |
 
-## Research questions
+Our guiding principle is **derivation before convention**. For example, the calendar lesson asks a reader to observe recurring cycles, detect when their counts drift apart, and check a correction. It does not ask them to adopt our calendar.
 
-- What patterns could help readers determine where to begin and how to proceed?
-- Which representations help readers derive meanings and relationships from the artifact itself?
-- How can readers test competing interpretations?
-- What can readers still reconstruct if parts of the artifact wear away?
+## Status
 
-## Development status
+The reports contain documented precedents, worked examples, estimates, and proposed tests. Seed Disc’s reader and materials tests are planned, not completed. We have not established independent decipherability, qualified storage capacity, or environmental lifetime. The final content, layout, and substrate are open. Stainless steel will remain part of development testing.
 
-Seed Disc is in development. Independent decipherability is a research objective and remains to be demonstrated.
+Seed Disc is founder-led by Rich Green. AI tools assisted in research, comparison, and drafting. The source trail and assumptions are included for independent review.
 
-## Contributing
+## Contribute a review
 
-We welcome sourced research, critiques, and reproducible tests. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to participate and [LICENSING.md](LICENSING.md) for reuse terms.
+Start with [Where you fit](REVIEW_GUIDE.md). Pick a specific claim, example, or model input and tell us what would make it stronger or change the conclusion. A convincing reason to simplify, change course, or stop is a contribution too.
 
-Visit the [Seed Disc website](https://seeddisc.com).
+See the [roadmap](ROADMAP.md), [precedents and credits](PRECEDENTS.md), [contribution guide](CONTRIBUTING.md), and [licensing notes](LICENSING.md).
+
+[Seed Disc project website](https://seeddisc.com)
