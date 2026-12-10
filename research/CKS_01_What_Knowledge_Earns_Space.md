@@ -18,7 +18,7 @@ The design should be useful to someone who can distinguish marks, compare object
 | Finder with simple tools | Can use an available lens, sticks, cord, a level reference or a separate record surface. Which tools are supplied is recorded. | Recovers an observation or method and checks it on a new example. |
 | Finder with specialist resources | Has a suitable imager, related documents, a language specialist or multiple copies. Each dependency is recorded. | Can recover additional unique meaning or verify an earlier reconstruction. |
 
-A modern reader with unfamiliar labels is a proxy, not a simulation of a future culture. A blind session should mean no prior exposure to the artifact or its solution, not the absence of all cultural knowledge. Record participants’ prior familiarity with maps, mathematics and astronomy. A participant who recognizes the convention may succeed for a different reason from one who derives it from the artifact. [P]
+Today’s participants are proxy readers who bring their own knowledge and conventions. Independent blind decipherability testing is reserved for mature artifacts under the [research progression](decisions/2026-12-10_Research_Methodology_Evolution.md). Record participants’ prior familiarity with maps, mathematics and astronomy. A participant who recognizes the convention may succeed for a different reason from one who derives it from the artifact. [P]
 
 ## 2. What different kinds of knowledge buy
 
@@ -124,7 +124,7 @@ The correction changes where the **counted block ends**, not the Moon or seasons
 ## 5. Test sequence and decision rules
 
 1. **Score the lesson before scoring the medium.** Make matched paper artifacts for observation → prediction → check. Give the same information area to alternative layouts. Include a shuffled or no-check condition where it answers the question. Keep the facilitator key out of participant materials.
-2. **Separate first action from comprehension.** Record noticing, beginning, interpreting, transfer to an unseen case, and recovery after damage as separate endpoints. A ring or other cue can improve entry without improving interpretation. Keep “Where Do You Begin?” as a proposed cue pilot, not a test of the whole system.
+2. **Separate first action from comprehension.** Record noticing, beginning, interpreting, transfer to an unseen case, and recovery after damage as separate endpoints. A ring or other cue can improve entry without improving interpretation. An entry-cue comparison would address a component-level question.
 3. **Measure the complete unit at actual scale.** Count the mm² required for the diagram, a worked example, the check and the needed key. Logistics and visibility can then move into the companion material and capacity work.
 4. **Try to falsify the value proposition.** Compare the best Seed Disc lesson against an equally sized plain illustrated teaching panel and a simple archive pointer where appropriate. If the first does not permit more independently checked progress, there is no demonstrated reason to prefer it. If simpler designs repeatedly win, change the concept or stop that line of work.
 

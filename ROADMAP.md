@@ -10,7 +10,19 @@ The initial research series sets out three decisions that should shape the desig
 
 In this phase, the useful outputs are corrected claims, better alternatives, a more precise definition of success, and priorities for tests. No specimen or participant is needed to review the reports.
 
-## Prepare for later validation
+## Research progression
+
+Early studies isolate problems we can fix. The progression below describes how that work can inform whole-artifact validation. Components can advance at different rates, and findings may send work back to an earlier stage.
+
+1. **Foundational research.** Examine knowledge selection, information architecture, symbols, instructional dependencies, and physical readout.
+2. **Component-level evaluation.** Compare cues, lesson elements, and physical marks to identify specific problems.
+3. **Guided interpretation and comprehension.** Document the help readers need and examine whether they can explain or apply what they learn.
+4. **Integrated evaluation with progressively reduced assistance.** Study the assembled design and see where interpretation still depends on prompts or explanations.
+5. **Independent blind decipherability testing.** Ask what readers unfamiliar with the project can recover from a mature disc on its own under stated conditions, without interpretive help. Report results for the readers and conditions studied.
+
+Study methods and criteria are chosen for each research question with expert input. See the [December 10, 2026 methodology decision](research/decisions/2026-12-10_Research_Methodology_Evolution.md) for the rationale and open questions.
+
+## Candidate development studies
 
 **Paper reader study.** Turn one candidate lesson into a complete fixture at actual size. Compare it with an equally sized, plain teaching panel. Record whether readers can apply the lesson to an unseen example, not just where they look first. A start-cue exercise can answer a narrower question separately.
 

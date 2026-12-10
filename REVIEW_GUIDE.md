@@ -13,6 +13,12 @@ You do not need to review the entire project. Pick a section and answer one ques
 | Human factors or experimental design | [Recoverable capacity, §5](research/CKS_03_Recoverable_Information_Capacity.md) | Identify a confound in the proposed reader test. Suggest a task and a control that distinguish seeing a cue from understanding a lesson. |
 | Archival science or preservation engineering | [Recoverable capacity, §§4–5](research/CKS_03_Recoverable_Information_Capacity.md) | Remove an index, key, or face. Which useful content could still be independently recovered, and what would make it more robust? |
 
+## Help shape a study
+
+Early studies can diagnose a specific problem in a cue, symbol, lesson, or physical mark. Propose a comparison that isolates that problem and say what finding would change the design. For guided or integrated studies, identify what help should be recorded and how to tell when readers still depend on it. Distinguish interpretive help from standard instructions and declared viewing conditions.
+
+The [December 10, 2026 methodology decision](research/decisions/2026-12-10_Research_Methodology_Evolution.md) explains when independent blind decipherability testing can assess what unfamiliar readers recover from a mature disc under stated conditions. We welcome proposals for study methods, controls, and ways to interpret partial or unsuccessful readings.
+
 ## What to include in a review
 
 1. Point to the report, section, claim, or workbook input.
