@@ -14,9 +14,15 @@ Our guiding principle is **derivation before convention**. For example, the cale
 
 The reports contain documented precedents, worked examples, estimates, and proposed tests. Seed Disc’s reader and materials tests are planned, not completed. We have not established independent decipherability, qualified storage capacity, or environmental lifetime. The final content, layout, and substrate are open. Stainless steel will remain part of development testing.
 
-Seed Disc is founder-led by Rich Green. AI tools assisted in research, comparison, and drafting. The source trail and assumptions are included for independent review.
-
 Independent blind decipherability testing is a culminating objective for mature artifacts. The [December 10, 2026 methodology decision](research/decisions/2026-12-10_Research_Methodology_Evolution.md) explains how earlier studies identify specific, fixable problems.
+
+## AI-assisted research methodology
+
+Seed Disc is founder-led by Rich Green. AI assists with source discovery, comparison, and drafting. A human owner is responsible for research decisions, checks key claims against the available evidence, and decides what is ready for release.
+
+The proposed workflow gives the same draft to multiple AI systems for separate reviews. Reviewers flag unsupported claims, unstated assumptions, and methodological weaknesses. The editor checks the findings against primary sources where practical, records disagreements and unresolved issues, and submits the revised draft and summary for a fresh check. Agreement between AI systems does not constitute independent empirical validation. The workflow calls for versioned drafts and records of source passages, assumptions, calculation inputs, review decisions, and corrections so readers can trace claims and repeat the checks where the evidence is available.
+
+Read the [one-page summary](research/cross-check/Seed_Disc_Research_Integrity_Summary.md), the [research integrity working paper](research/cross-check/AI_Assisted_Research_Integrity.md), and the [proposed cross-review procedure](research/cross-check/Seed_Disc_Fact_Check_Cross_Review.md).
 
 ## Contribute a review
 
