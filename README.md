@@ -10,6 +10,8 @@ Seed Disc is an open research project asking whether a durable physical artifact
 
 Our guiding principle is **derivation before convention**. For example, the calendar lesson asks a reader to observe recurring cycles, detect when their counts drift apart, and check a correction. It does not ask them to adopt our calendar.
 
+[Recoverable task capacity (v0.3 technical-review draft, PDF)](research/Seed_Disc_Recoverable_Capacity_v0.3.pdf) examines how the assumed mark-to-letter multiplier changes nominal caption counts. Physical readability, full-scale placement, and independent access through each duplicate entry remain unverified.
+
 ## Status
 
 The reports contain documented precedents, worked examples, estimates, and proposed tests. Seed Disc’s reader and materials tests are planned, not completed. We have not established independent decipherability, qualified storage capacity, or environmental lifetime. The final content, layout, and substrate are open. Stainless steel will remain part of development testing.
