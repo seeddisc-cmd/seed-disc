@@ -1,0 +1,41 @@
+AREA BUDGET ONLY | nominal cells and candidate fixture sets
+All areas are mm^2 and all x-heights are mm.
+Cell and fixture views are alternatives, not additive.
+
+scenario,usable_area,entry_area,foundation_area,extended_area,entry_height,foundation_height,extended_height,entry_cells,foundation_cells,extended_cells,total_cells,text_page_equivalents,calendar_sets,geometry_sets,lever_sets
+coarse,29396.669429,8231.067440,12346.601160,8819.000829,2.000,0.750,0.700,134,5738,5881,11753,5.877,1,1,1
+finer,36712.582635,10279.523138,15419.284707,11013.774790,2.000,0.500,0.245,167,16124,59962,76253,38.127,1,1,1
+specialist,43868.875917,12283.285257,18424.927885,13160.662775,2.000,0.300,0.080,200,53521,672010,725731,362.865,1,1,2
+
+FINER BASELINE | calendar entry,foundation,extended tier slots
+1,8,14
+
+FINER SENSITIVITY | only stroke and gap varied together
+stroke_and_gap_um,extended_x_height_mm,extended_caption_cells
+10,0.245,59962
+25,0.245,59962
+35,0.245,59962
+50,0.350,29381
+75,0.525,13058
+100,0.700,7345
+
+FINER SENSITIVITY | entry share varied, remaining ratio fixed
+entry_share,entry_area_mm2,calendar_candidate_sets
+0.20,7342.516527,0
+0.28,10279.523138,1
+0.35,12849.403922,1
+0.44,16153.536359,2
+0.50,18356.291317,2
+minimum_entry_share_for_two_entry_allocations,0.435817882
+
+MULTIPLIER SENSITIVITY | vary height factor only within each case
+scenario,feature_um,height_factor,extended_x_height_mm,extended_cells,total_cells,calendar_area_bound
+coarse,100,5,0.500,11528,17400,1
+coarse,100,7,0.700,5881,11753,1
+coarse,100,9,0.900,3558,7677,1
+finer,35,5,0.245,59962,76253,1
+finer,35,7,0.245,59962,76253,1
+finer,35,9,0.315,36273,52564,1
+specialist,10,5,0.080,672010,725731,1
+specialist,10,7,0.080,672010,725731,1
+specialist,10,9,0.090,530971,584692,1
