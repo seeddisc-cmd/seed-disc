@@ -1,5 +1,13 @@
 # Seed Disc research roadmap
 
+**Program Baseline 03 — December 16, 2026.** See the [scope decision](research/decisions/2026-12-16_Program_Baseline_03.md). The original physical research progression remains in force. Two complementary new workstreams are proposed, subject to defined studies, qualified review and resources.
+
+## Contemporary encyclopedia and Comparative Knowledge Systems
+
+- **Encyclopedia pilot:** adapt existing calendar, shadow-ratio and lever examples to versioned reference entries with prerequisites, derivations, evidence, limitations, accessible visual explanations and cross-links. Assess present-day navigation, comprehension and transfer separately from physical recovery. No launch date or comprehensive coverage claim.
+- **Major comparative research candidate:** begin with astronomy and calendars; record dated primary sources, original notation, conversion rules, potential transmission routes, independent observational controls, alternatives and counterevidence. Include scientific, religious, philosophical, esoteric and indigenous traditions within appropriate cultural context. Report uncertainty and negative findings. Do not infer shared ancestry solely from a numerical match.
+- **Integration:** select reviewed material for appropriate physical, printable and digital editions; preserve versioned source records and correction history. Do not change approved prototype artwork or substitute digital usability for blind physical decipherability.
+
 ## Open for review now
 
 The initial research series sets out three decisions that should shape the design: what knowledge to preserve, which material–mark combinations to test, and how much useful information a reader could recover. The reports are ready to critique. Their scenarios and test plans are not experimental results.
