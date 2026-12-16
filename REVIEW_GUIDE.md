@@ -4,6 +4,8 @@ You do not need to review the entire project. Pick a section and answer one ques
 
 | If your background is in… | Start with | A contribution we can use |
 | --- | --- | --- |
+| History of science, comparative religion, archaeoastronomy or anthropology | [Program Baseline 03](research/decisions/2026-12-16_Program_Baseline_03.md) | Identify a securely dated primary source, a comparable convention, plausible transmission history and evidence that would distinguish alternatives. |
+| Encyclopedic editing, accessibility, information architecture, or library science | [Program Baseline 03](research/decisions/2026-12-16_Program_Baseline_03.md) | Propose an accessible entry, prerequisite cross-link, evidence record or distinct usability measure; identify what an unfamiliar reader needs to verify it. |
 | Archaeology, epigraphy, linguistics, or semiotics | [Knowledge selection, §§1 and 4](research/CKS_01_What_Knowledge_Earns_Space.md) | Give a plausible wrong reading of a notation or sequence. What independent clue would let a reader reject it? |
 | Curriculum design, technical education, or engineering | [Knowledge selection, §§2–3](research/CKS_01_What_Knowledge_Earns_Space.md) | Identify a missing prerequisite in the shadow-ratio or lever lesson. Propose an unseen test case that distinguishes understanding from imitation. |
 | Astronomy, navigation, or metrology | [Knowledge selection, §3.1](research/CKS_01_What_Knowledge_Earns_Space.md) | Try to break the drift lesson under realistic observation conditions. What would a finder need to measure or record differently to verify the result? |

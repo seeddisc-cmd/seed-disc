@@ -1,6 +1,8 @@
 # Seed Disc
 
-Seed Disc is an open research project asking whether a durable physical artifact can help future readers reconstruct useful knowledge when our languages, tools, and institutions are unavailable. We investigate three questions before choosing the design.
+Seed Disc is an open research and knowledge project for present and future civilizations. We are developing an encyclopedia of foundational human knowledge for contemporary education, exploration and practical use, together with durable physical artifacts designed to help future readers reconstruct useful knowledge when our languages, tools, and institutions are unavailable.
+
+The [Program Baseline 03 decision](research/decisions/2026-12-16_Program_Baseline_03.md) of December 16, 2026 makes the encyclopedia a core objective. Comparative Knowledge Systems is a candidate for future research. The physical research series investigates three questions before choosing the design.
 
 | Research question | What’s available |
 | --- | --- |
@@ -11,6 +13,12 @@ Seed Disc is an open research project asking whether a durable physical artifact
 Our guiding principle is **derivation before convention**. For example, the calendar lesson asks a reader to observe recurring cycles, detect when their counts drift apart, and check a correction. It does not ask them to adopt our calendar.
 
 [Recoverable task capacity (v0.3 technical-review draft, PDF)](research/Seed_Disc_Recoverable_Capacity_v0.3.pdf) examines how the assumed mark-to-letter multiplier changes nominal caption counts. Physical readability, full-scale placement, and independent access through each duplicate entry remain unverified.
+
+## Contemporary encyclopedia and comparative research
+
+The proposed encyclopedia connects observable phenomena, derivations, prerequisites, applications, evidence and corrections. Reviewed content can serve contemporary readers in physical and complementary print/digital editions and inform future durable, progressively finer optical layers. We will evaluate contemporary usability separately from independent physical recoverability.
+
+Comparative Knowledge Systems is a major research candidate: investigate how knowledge converges, spreads, diverges, or loses context across scientific, astronomical, calendrical, mathematical, cultural, religious, philosophical, esoteric and indigenous traditions, including Kabbalah. Consider independent discovery, documented transmission, common ancestry, coincidence and unresolved origins without predetermined conclusions. The initial proposed focus is astronomical/calendrical comparison with independently measurable references.
 
 ## Status
 
