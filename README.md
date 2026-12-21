@@ -20,7 +20,7 @@ The proposed encyclopedia connects observable phenomena, derivations, prerequisi
 
 Comparative Knowledge Systems is a major research candidate: investigate how knowledge converges, spreads, diverges, or loses context across scientific, astronomical, calendrical, mathematical, cultural, religious, philosophical, esoteric and indigenous traditions, including Kabbalah. Consider independent discovery, documented transmission, common ancestry, coincidence and unresolved origins without predetermined conclusions. The initial proposed focus is astronomical/calendrical comparison with independently measurable references.
 
-Browse the [50 research candidates](research/candidates/README.md) and suggest sources or tests. Four are accepted for consideration and 46 are proposed for review.
+Explore the [53 research candidates](research/candidates/README.md), [17 supplementary topics and methods](research/candidates/Supplementary.md) and [78 knowledge topics](research/candidates/Knowledge_Tree.md). Each candidate has a stable ID and a review status.
 
 ## Status
 
