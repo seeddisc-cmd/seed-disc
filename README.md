@@ -20,6 +20,8 @@ The proposed encyclopedia connects observable phenomena, derivations, prerequisi
 
 Comparative Knowledge Systems is a major research candidate: investigate how knowledge converges, spreads, diverges, or loses context across scientific, astronomical, calendrical, mathematical, cultural, religious, philosophical, esoteric and indigenous traditions, including Kabbalah. Consider independent discovery, documented transmission, common ancestry, coincidence and unresolved origins without predetermined conclusions. The initial proposed focus is astronomical/calendrical comparison with independently measurable references.
 
+Browse the [50 research candidates](research/candidates/README.md) and suggest sources or tests. Four are accepted for consideration and 46 are proposed for review.
+
 ## Status
 
 The reports contain documented precedents, worked examples, estimates, and proposed tests. Seed Disc’s reader and materials tests are planned, not completed. We have not established independent decipherability, qualified storage capacity, or environmental lifetime. The final content, layout, and substrate are open. Stainless steel will remain part of development testing.
